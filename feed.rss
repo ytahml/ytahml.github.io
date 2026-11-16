@@ -4,10 +4,133 @@
         <title>花木凋零成兰</title>
         <link>https://imulan.top/</link>
         <description></description>
-        <lastBuildDate>Mon, 09 Nov 2026 00:04:40 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 16 Nov 2026 00:32:01 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <copyright>Copyright (c) 2025-present, 花木雕成兰</copyright>
+        <item>
+            <title><![CDATA[GitHub 热门 AI 项目（2026 年第 47 周）]]></title>
+            <link>https://imulan.top/GitHub相关/2026/GitHub热门AI项目（2026年第47周）.html</link>
+            <guid isPermaLink="false">https://imulan.top/GitHub相关/2026/GitHub热门AI项目（2026年第47周）.html</guid>
+            <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[GitHub 热门 AI 项目（2026 年第 47 周）
+
+本周主线：Agent 的“工作前后”配套工具受到关注——从先整理需求、让独立审阅者找盲点，到技能安全检查、浏览器操作与终端编码，项目开始覆]]></description>
+            <content:encoded><![CDATA[<h1 id="github-热门-ai-项目-2026-年第-47-周" tabindex="-1">GitHub 热门 AI 项目（2026 年第 47 周） <a class="header-anchor" href="#github-热门-ai-项目-2026-年第-47-周" aria-label="Permalink to &quot;GitHub 热门 AI 项目（2026 年第 47 周）&quot;"></a></h1>
+<blockquote>
+<p>数据来源：GitHub Trending 英文总榜、Python 周榜与 TypeScript 周榜（2026 年第 47 周）。总 Star 为 GitHub 仓库 API 快照，周增量为对应榜单页面显示值。</p>
+</blockquote>
+<p>本周主线：<strong>Agent 的“工作前后”配套工具受到关注</strong>——从先整理需求、让独立审阅者找盲点，到技能安全检查、浏览器操作与终端编码，项目开始覆盖更完整的协作链路；股票观察、智能家居和短视频生成则体现了 Agent 工具向具体生活与内容场景扩展。周榜热度表示关注度，不等于质量或个人适配性。</p>
+<h2 id="项目清单" tabindex="-1">项目清单 <a class="header-anchor" href="#项目清单" aria-label="Permalink to &quot;项目清单&quot;"></a></h2>
+<h3 id="_1-elephant-goldfish-model-google-elephant-goldfish-model" tabindex="-1">1. Elephant &amp; Goldfish Model（google/elephant-goldfish-model） <a class="header-anchor" href="#_1-elephant-goldfish-model-google-elephant-goldfish-model" aria-label="Permalink to &quot;1. Elephant &amp; Goldfish Model（google/elephant-goldfish-model）&quot;"></a></h3>
+<ul>
+<li><strong>仓库地址</strong>：<a href="https://github.com/google/elephant-goldfish-model" target="_blank" rel="noreferrer">https://github.com/google/elephant-goldfish-model</a></li>
+<li><strong>Star 数</strong>：19,743（本周 +5,539）</li>
+<li><strong>项目简介</strong>：面向 AI 助手的需求整理与评审流程：先汇总项目背景并起草规格，再由未参与前序讨论的审阅者检查假设和盲点；适合编码前审阅较复杂的需求。</li>
+<li><strong>本周热度亮点</strong>：英文总榜本周新增 5,539 Star，需求规格与独立复核成为 Agent 工程流程中的显著关注点。</li>
+<li><strong>技术栈</strong>：Python</li>
+</ul>
+<h3 id="_2-agent-skills-anthropics-skills" tabindex="-1">2. Agent Skills（anthropics/skills） <a class="header-anchor" href="#_2-agent-skills-anthropics-skills" aria-label="Permalink to &quot;2. Agent Skills（anthropics/skills）&quot;"></a></h3>
+<ul>
+<li><strong>仓库地址</strong>：<a href="https://github.com/anthropics/skills" target="_blank" rel="noreferrer">https://github.com/anthropics/skills</a></li>
+<li><strong>Star 数</strong>：195,345（本周 +6,220）</li>
+<li><strong>项目简介</strong>：Anthropic 的 Claude 技能示例库，以说明、脚本和资源封装可重复的专业任务；例如把文档制作或数据分析步骤整理成可复用流程。</li>
+<li><strong>本周热度亮点</strong>：英文总榜新增 6,220 Star；W46 周报已收录，本周再次上榜，延续受到关注，不据此推断有新功能发布。</li>
+<li><strong>技术栈</strong>：Python</li>
+</ul>
+<h3 id="_3-plannotator-backnotprop-plannotator" tabindex="-1">3. Plannotator（backnotprop/plannotator） <a class="header-anchor" href="#_3-plannotator-backnotprop-plannotator" aria-label="Permalink to &quot;3. Plannotator（backnotprop/plannotator）&quot;"></a></h3>
+<ul>
+<li><strong>仓库地址</strong>：<a href="https://github.com/backnotprop/plannotator" target="_blank" rel="noreferrer">https://github.com/backnotprop/plannotator</a></li>
+<li><strong>Star 数</strong>：11,820（本周 +818）</li>
+<li><strong>项目简介</strong>：本地浏览器中的 Agent 计划与代码审阅界面，可批注计划、原型或变更并把反馈交还 Agent；适合在自动执行前增加人工检查环节。</li>
+<li><strong>本周热度亮点</strong>：英文总榜新增 818 Star；项目 README 将其定位为编码 Agent 与个人助手的本地审阅层，补充了“执行前把关”的工具类型。</li>
+<li><strong>技术栈</strong>：TypeScript</li>
+</ul>
+<h3 id="_4-agent-browser-vercel-labs-agent-browser" tabindex="-1">4. Agent Browser（vercel-labs/agent-browser） <a class="header-anchor" href="#_4-agent-browser-vercel-labs-agent-browser" aria-label="Permalink to &quot;4. Agent Browser（vercel-labs/agent-browser）&quot;"></a></h3>
+<ul>
+<li><strong>仓库地址</strong>：<a href="https://github.com/vercel-labs/agent-browser" target="_blank" rel="noreferrer">https://github.com/vercel-labs/agent-browser</a></li>
+<li><strong>Star 数</strong>：51,609（本周 +4,601）</li>
+<li><strong>项目简介</strong>：面向 Agent 的浏览器自动化命令行工具，可读取网页可访问性结构并按元素操作；适合把网页查询与交互接入终端 Agent 流程。</li>
+<li><strong>本周热度亮点</strong>：英文总榜新增 4,601 Star；W46 周报也已收录，本周继续上榜，浏览器仍是 Agent 工具链的活跃方向。</li>
+<li><strong>技术栈</strong>：Rust</li>
+</ul>
+<h3 id="_5-daily-stock-analysis-zhulinsen-daily-stock-analysis" tabindex="-1">5. Daily Stock Analysis（ZhuLinsen/daily_stock_analysis） <a class="header-anchor" href="#_5-daily-stock-analysis-zhulinsen-daily-stock-analysis" aria-label="Permalink to &quot;5. Daily Stock Analysis（ZhuLinsen/daily_stock_analysis）&quot;"></a></h3>
+<ul>
+<li><strong>仓库地址</strong>：<a href="https://github.com/ZhuLinsen/daily_stock_analysis" target="_blank" rel="noreferrer">https://github.com/ZhuLinsen/daily_stock_analysis</a></li>
+<li><strong>Star 数</strong>：72,497（本周 +4,526）</li>
+<li><strong>项目简介</strong>：项目自述为多市场自选股生成 LLM 分析看板并每日推送；适合研究行情数据接入与报告自动化，不应把生成内容视作投资建议。</li>
+<li><strong>本周热度亮点</strong>：英文总榜新增 4,526 Star；股票研究与多源数据自动汇总进入本周 AI 项目讨论范围，项目效果未在本机验证。</li>
+<li><strong>技术栈</strong>：Python</li>
+</ul>
+<h3 id="_6-openmausbot-milind-soni-openmausbot" tabindex="-1">6. OpenMausBot（milind-soni/OpenMausBot） <a class="header-anchor" href="#_6-openmausbot-milind-soni-openmausbot" aria-label="Permalink to &quot;6. OpenMausBot（milind-soni/OpenMausBot）&quot;"></a></h3>
+<ul>
+<li><strong>仓库地址</strong>：<a href="https://github.com/milind-soni/OpenMausBot" target="_blank" rel="noreferrer">https://github.com/milind-soni/OpenMausBot</a></li>
+<li><strong>Star 数</strong>：23,369（本周 +6,413）</li>
+<li><strong>项目简介</strong>：本地优先的多 Agent 聊天应用，可在一个界面中组织已有的编码 Agent；适合希望以聊天方式查看和管理多个本机 Agent 的用户，需已有受支持的 Agent 环境。</li>
+<li><strong>本周热度亮点</strong>：英文总榜新增 6,413 Star；W46 周报已收录，本周继续上榜，桌面聊天式 Agent 入口仍有关注。</li>
+<li><strong>技术栈</strong>：TypeScript</li>
+</ul>
+<h3 id="_7-addy-osmani-agent-skills-addyosmani-agent-skills" tabindex="-1">7. Addy Osmani Agent Skills（addyosmani/agent-skills） <a class="header-anchor" href="#_7-addy-osmani-agent-skills-addyosmani-agent-skills" aria-label="Permalink to &quot;7. Addy Osmani Agent Skills（addyosmani/agent-skills）&quot;"></a></h3>
+<ul>
+<li><strong>仓库地址</strong>：<a href="https://github.com/addyosmani/agent-skills" target="_blank" rel="noreferrer">https://github.com/addyosmani/agent-skills</a></li>
+<li><strong>Star 数</strong>：117,937（本周 +3,670）</li>
+<li><strong>项目简介</strong>：把工程工作流、质量门槛和实践写成编码 Agent 可复用的技能；适合参考如何将团队工程习惯转成可执行说明。</li>
+<li><strong>本周热度亮点</strong>：英文总榜新增 3,670 Star；与技能平台仓库同时进入本周榜单，显示通用技能与工程实践模板两类内容都受到关注。</li>
+<li><strong>技术栈</strong>：JavaScript</li>
+</ul>
+<h3 id="_8-ha-mcp-homeassistant-ai-ha-mcp" tabindex="-1">8. HA-MCP（homeassistant-ai/ha-mcp） <a class="header-anchor" href="#_8-ha-mcp-homeassistant-ai-ha-mcp" aria-label="Permalink to &quot;8. HA-MCP（homeassistant-ai/ha-mcp）&quot;"></a></h3>
+<ul>
+<li><strong>仓库地址</strong>：<a href="https://github.com/homeassistant-ai/ha-mcp" target="_blank" rel="noreferrer">https://github.com/homeassistant-ai/ha-mcp</a></li>
+<li><strong>Star 数</strong>：7,878（本周 +2,348）</li>
+<li><strong>项目简介</strong>：通过 MCP 让 AI 助手连接并管理 Home Assistant；适合已有智能家居平台的用户，用自然语言配置或自动化设备流程。</li>
+<li><strong>本周热度亮点</strong>：Python 周榜新增 2,348 Star；MCP 工具开始覆盖智能家居管理这一具体场景。</li>
+<li><strong>技术栈</strong>：Python</li>
+</ul>
+<h3 id="_9-moneyprinterturbo-harry0703-moneyprinterturbo" tabindex="-1">9. MoneyPrinterTurbo（harry0703/MoneyPrinterTurbo） <a class="header-anchor" href="#_9-moneyprinterturbo-harry0703-moneyprinterturbo" aria-label="Permalink to &quot;9. MoneyPrinterTurbo（harry0703/MoneyPrinterTurbo）&quot;"></a></h3>
+<ul>
+<li><strong>仓库地址</strong>：<a href="https://github.com/harry0703/MoneyPrinterTurbo" target="_blank" rel="noreferrer">https://github.com/harry0703/MoneyPrinterTurbo</a></li>
+<li><strong>Star 数</strong>：143,814（本周 +3,061）</li>
+<li><strong>项目简介</strong>：README 自述可从主题或关键词生成脚本、匹配素材、添加字幕和背景音乐并合成短视频；适合观察自动化视频生产链路，产出质量与素材适配仍需实际核验。</li>
+<li><strong>本周热度亮点</strong>：Python 周榜新增 3,061 Star；内容生成从单次文本生成延伸到素材匹配、字幕与合成的完整流程。</li>
+<li><strong>技术栈</strong>：Python</li>
+</ul>
+<h3 id="_10-skillspector-nvidia-skillspector" tabindex="-1">10. SkillSpector（NVIDIA/SkillSpector） <a class="header-anchor" href="#_10-skillspector-nvidia-skillspector" aria-label="Permalink to &quot;10. SkillSpector（NVIDIA/SkillSpector）&quot;"></a></h3>
+<ul>
+<li><strong>仓库地址</strong>：<a href="https://github.com/NVIDIA/SkillSpector" target="_blank" rel="noreferrer">https://github.com/NVIDIA/SkillSpector</a></li>
+<li><strong>Star 数</strong>：26,234（本周 +1,248）</li>
+<li><strong>项目简介</strong>：Agent 技能安装前的安全扫描器，尝试识别可疑模式、提示注入及供应链风险；适合把技能包纳入代码审查式的初步检查，不能代替完整安全审计。</li>
+<li><strong>本周热度亮点</strong>：Python 周榜新增 1,248 Star；技能安全与安装前检查成为 Agent 技能生态的配套关注点，README 中的扫描效果数据属于项目自述。</li>
+<li><strong>技术栈</strong>：Python</li>
+</ul>
+<h3 id="_11-last-30-days-mvanhorn-last30days-skill" tabindex="-1">11. Last 30 Days（mvanhorn/last30days-skill） <a class="header-anchor" href="#_11-last-30-days-mvanhorn-last30days-skill" aria-label="Permalink to &quot;11. Last 30 Days（mvanhorn/last30days-skill）&quot;"></a></h3>
+<ul>
+<li><strong>仓库地址</strong>：<a href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noreferrer">https://github.com/mvanhorn/last30days-skill</a></li>
+<li><strong>Star 数</strong>：67,779（本周 +783）</li>
+<li><strong>项目简介</strong>：面向 Agent 的近期主题研究技能，项目描述涵盖 Reddit、X、YouTube、Hacker News 与网页检索后汇总；适合快速了解某个话题近况，实际来源覆盖和账号/API 条件需按其当前说明核对。</li>
+<li><strong>本周热度亮点</strong>：Python 周榜新增 783 Star；跨站点检索与归纳继续出现于 Agent 技能类项目中。</li>
+<li><strong>技术栈</strong>：Python</li>
+</ul>
+<h3 id="_12-qwen-code-qwenlm-qwen-code" tabindex="-1">12. Qwen Code（QwenLM/qwen-code） <a class="header-anchor" href="#_12-qwen-code-qwenlm-qwen-code" aria-label="Permalink to &quot;12. Qwen Code（QwenLM/qwen-code）&quot;"></a></h3>
+<ul>
+<li><strong>仓库地址</strong>：<a href="https://github.com/QwenLM/qwen-code" target="_blank" rel="noreferrer">https://github.com/QwenLM/qwen-code</a></li>
+<li><strong>Star 数</strong>：30,540（本周 +1,173）</li>
+<li><strong>项目简介</strong>：开源终端编码 Agent，README 也列出编辑器、桌面、浏览器和聊天等使用入口；快速开始要求 Node.js 22 或更新版本，并配置支持的模型账户或 API 凭据。</li>
+<li><strong>本周热度亮点</strong>：TypeScript 周榜新增 1,173 Star；终端编码 Agent 保持关注，试用前需考虑运行时和模型服务商配置。</li>
+<li><strong>技术栈</strong>：TypeScript</li>
+</ul>
+<h2 id="本周趋势总结" tabindex="-1">本周趋势总结 <a class="header-anchor" href="#本周趋势总结" aria-label="Permalink to &quot;本周趋势总结&quot;"></a></h2>
+<ol>
+<li><strong>Agent 开始补齐工程前后环节</strong>：Elephant &amp; Goldfish Model 做需求规格与复核，Plannotator 管理人工反馈，技能仓库提供可复用流程，SkillSpector 聚焦安装前安全检查。</li>
+<li><strong>交互入口持续扩展</strong>：Agent Browser 面向网页操作，OpenMausBot 和 Qwen Code 提供不同的桌面/终端使用方式，HA-MCP 则连接智能家居平台。</li>
+<li><strong>垂直应用关注仍在增长</strong>：股票数据观察与短视频生成进入本周候选；它们展示的是应用方向，不等同于投资有效性或内容生成质量。</li>
+</ol>
+<blockquote>
+<p>快照说明：总 Star 数取 GitHub 仓库 API 读取值，周增量取对应 GitHub Trending 页面显示值；总量与周增量采集时刻不同，可能变化。项目用途及安装条件按仓库说明整理，未在本机运行验证。</p>
+</blockquote>
+<p><em>（内容由AI生成，仅供参考）</em></p>
+]]></content:encoded>
+            <author>花木凋零成兰</author>
+        </item>
         <item>
             <title><![CDATA[GitHub 热门 AI 项目（2026 年第 46 周）]]></title>
             <link>https://imulan.top/GitHub相关/2026/GitHub热门AI项目（2026年第46周）.html</link>
@@ -2116,6 +2239,7 @@
 <p>这里按周整理 GitHub Trending 中值得关注的 AI 项目，记录项目简介、周度 Star 增长与趋势观察。数据为发布时的榜单快照，仅供了解开源 AI 项目的阶段性热度。</p>
 <h2 id="_2026-年" tabindex="-1">2026 年 <a class="header-anchor" href="#_2026-年" aria-label="Permalink to &quot;2026 年&quot;"></a></h2>
 <ul>
+<li><a href="./2026/GitHub热门AI项目（2026年第47周）.html">GitHub 热门 AI 项目（第 47 周）</a></li>
 <li><a href="./2026/GitHub热门AI项目（2026年第46周）.html">GitHub 热门 AI 项目（第 46 周）</a></li>
 <li><a href="./2026/GitHub热门AI项目（2026年第45周）.html">GitHub 热门 AI 项目（第 45 周）</a></li>
 <li><a href="./2026/GitHub热门AI项目（2026年第44周）.html">GitHub 热门 AI 项目（第 44 周）</a></li>
