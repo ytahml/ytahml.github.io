@@ -4,10 +4,134 @@
         <title>花木凋零成兰</title>
         <link>https://imulan.top/</link>
         <description></description>
-        <lastBuildDate>Thu, 19 Nov 2026 09:13:31 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 23 Nov 2026 00:27:07 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <copyright>Copyright (c) 2025-present, 花木雕成兰</copyright>
+        <item>
+            <title><![CDATA[GitHub 热门 AI 项目（2026 年第 48 周）]]></title>
+            <link>https://imulan.top/GitHub相关/2026/GitHub热门AI项目（2026年第48周）.html</link>
+            <guid isPermaLink="false">https://imulan.top/GitHub相关/2026/GitHub热门AI项目（2026年第48周）.html</guid>
+            <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[GitHub 热门 AI 项目（2026 年第 48 周）
+
+本周主线：Agent 工具开始补齐“从想法到交付”的工程环节——方案审阅、代码检查、浏览器调试和安全测试，与可嵌入应用的交互协议、办公组件]]></description>
+            <content:encoded><![CDATA[<h1 id="github-热门-ai-项目-2026-年第-48-周" tabindex="-1">GitHub 热门 AI 项目（2026 年第 48 周） <a class="header-anchor" href="#github-热门-ai-项目-2026-年第-48-周" aria-label="Permalink to &quot;GitHub 热门 AI 项目（2026 年第 48 周）&quot;"></a></h1>
+<blockquote>
+<p>数据来源：GitHub Trending 全语言周榜（从中筛选 AI/Agent 相关项目）；另以 GitHub Trending Python 周榜补充观察 PyRIT。总 Star 数为 2026-11-23 GitHub 仓库 API 快照，周增量取对应周榜页面显示值。</p>
+</blockquote>
+<p>本周主线：<strong>Agent 工具开始补齐“从想法到交付”的工程环节</strong>——方案审阅、代码检查、浏览器调试和安全测试，与可嵌入应用的交互协议、办公组件并行升温；技能库也继续向研究、视频处理等具体任务扩展。</p>
+<h2 id="项目清单" tabindex="-1">项目清单 <a class="header-anchor" href="#项目清单" aria-label="Permalink to &quot;项目清单&quot;"></a></h2>
+<h3 id="_1-plannotator-backnotprop-plannotator" tabindex="-1">1. Plannotator（backnotprop/plannotator） <a class="header-anchor" href="#_1-plannotator-backnotprop-plannotator" aria-label="Permalink to &quot;1. Plannotator（backnotprop/plannotator）&quot;"></a></h3>
+<ul>
+<li><strong>仓库地址</strong>：<a href="https://github.com/backnotprop/plannotator" target="_blank" rel="noreferrer">https://github.com/backnotprop/plannotator</a></li>
+<li><strong>Star 数</strong>：14,421（本周 +3,396）</li>
+<li><strong>项目简介</strong>：为编码 Agent 提供本地浏览器评审界面，可批注计划、规格或生成的 HTML，再把反馈交回 Agent；适合在自动实现前后做人工把关。</li>
+<li><strong>本周热度亮点</strong>：继 2026-W47 后再次出现在全语言周榜，延续关注；本周新增 3,396 Star。</li>
+<li><strong>技术栈</strong>：TypeScript</li>
+</ul>
+<h3 id="_2-stitch-design-skills-google-labs-code-stitch-skills" tabindex="-1">2. Stitch Design Skills（google-labs-code/stitch-skills） <a class="header-anchor" href="#_2-stitch-design-skills-google-labs-code-stitch-skills" aria-label="Permalink to &quot;2. Stitch Design Skills（google-labs-code/stitch-skills）&quot;"></a></h3>
+<ul>
+<li><strong>仓库地址</strong>：<a href="https://github.com/google-labs-code/stitch-skills" target="_blank" rel="noreferrer">https://github.com/google-labs-code/stitch-skills</a></li>
+<li><strong>Star 数</strong>：11,904（本周 +2,431）</li>
+<li><strong>项目简介</strong>：面向 Google Stitch MCP 的设计、构建与工具类 Agent Skills；可用于让编码 Agent 从界面设计继续到组件实现。</li>
+<li><strong>本周热度亮点</strong>：全语言周榜本周新增 2,431 Star，Agent Skills 正从通用指令扩展到设计与实现的专门环节。</li>
+<li><strong>技术栈</strong>：TypeScript</li>
+</ul>
+<h3 id="_3-modern-web-guidance-googlechrome-modern-web-guidance-src" tabindex="-1">3. Modern Web Guidance（GoogleChrome/modern-web-guidance-src） <a class="header-anchor" href="#_3-modern-web-guidance-googlechrome-modern-web-guidance-src" aria-label="Permalink to &quot;3. Modern Web Guidance（GoogleChrome/modern-web-guidance-src）&quot;"></a></h3>
+<ul>
+<li><strong>仓库地址</strong>：<a href="https://github.com/GoogleChrome/modern-web-guidance-src" target="_blank" rel="noreferrer">https://github.com/GoogleChrome/modern-web-guidance-src</a></li>
+<li><strong>Star 数</strong>：10,201（本周 +4,400）</li>
+<li><strong>项目简介</strong>：把现代 Web 平台实践与浏览器兼容性资料提供给编码 Agent；可查询某种实现建议或扫描代码中的旧式模式。安装 CLI 需要 Node.js 22 或更高版本。</li>
+<li><strong>本周热度亮点</strong>：全语言周榜本周新增 4,400 Star，显示“给 Agent 补充更新后的平台知识”受到关注。</li>
+<li><strong>技术栈</strong>：TypeScript</li>
+</ul>
+<h3 id="_4-opencodereview-alibaba-open-code-review" tabindex="-1">4. OpenCodeReview（alibaba/open-code-review） <a class="header-anchor" href="#_4-opencodereview-alibaba-open-code-review" aria-label="Permalink to &quot;4. OpenCodeReview（alibaba/open-code-review）&quot;"></a></h3>
+<ul>
+<li><strong>仓库地址</strong>：<a href="https://github.com/alibaba/open-code-review" target="_blank" rel="noreferrer">https://github.com/alibaba/open-code-review</a></li>
+<li><strong>Star 数</strong>：55,407（本周 +4,032）</li>
+<li><strong>项目简介</strong>：把确定性检查流程与 LLM Agent 结合做代码审查，并针对多语言代码给出行级意见；适合在提交或合并前辅助检查潜在问题。</li>
+<li><strong>本周热度亮点</strong>：全语言周榜本周新增 4,032 Star，代码审查开始更多尝试“规则检查＋模型复核”的组合；仓库中的性能描述属于项目方自述。</li>
+<li><strong>技术栈</strong>：Go</li>
+</ul>
+<h3 id="_5-last30days-mvanhorn-last30days-skill" tabindex="-1">5. /last30days（mvanhorn/last30days-skill） <a class="header-anchor" href="#_5-last30days-mvanhorn-last30days-skill" aria-label="Permalink to &quot;5. /last30days（mvanhorn/last30days-skill）&quot;"></a></h3>
+<ul>
+<li><strong>仓库地址</strong>：<a href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noreferrer">https://github.com/mvanhorn/last30days-skill</a></li>
+<li><strong>Star 数</strong>：72,691（本周 +4,198）</li>
+<li><strong>项目简介</strong>：跨 Reddit、Hacker News、GitHub 等来源收集近期讨论并生成带依据的主题简报；README 说明 X、YouTube 等部分来源需完成额外设置。</li>
+<li><strong>本周热度亮点</strong>：继 2026-W47 后再次出现在全语言周榜，延续关注；本周新增 4,198 Star，跨平台研究仍是 Agent 技能的热门方向。</li>
+<li><strong>技术栈</strong>：Python</li>
+</ul>
+<h3 id="_6-chrome-devtools-mcp-chromedevtools-chrome-devtools-mcp" tabindex="-1">6. Chrome DevTools MCP（ChromeDevTools/chrome-devtools-mcp） <a class="header-anchor" href="#_6-chrome-devtools-mcp-chromedevtools-chrome-devtools-mcp" aria-label="Permalink to &quot;6. Chrome DevTools MCP（ChromeDevTools/chrome-devtools-mcp）&quot;"></a></h3>
+<ul>
+<li><strong>仓库地址</strong>：<a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" rel="noreferrer">https://github.com/ChromeDevTools/chrome-devtools-mcp</a></li>
+<li><strong>Star 数</strong>：58,836（本周 +2,795）</li>
+<li><strong>项目简介</strong>：让编码 Agent 检查和操作实时 Chrome，用于浏览器自动化、网络与控制台排查及性能分析。MCP 客户端可访问浏览器内容，使用前应避免在含敏感信息的浏览器会话中启用。</li>
+<li><strong>本周热度亮点</strong>：全语言周榜本周新增 2,795 Star，浏览器调试能力正成为编码 Agent 工具链的一部分。</li>
+<li><strong>技术栈</strong>：TypeScript</li>
+</ul>
+<h3 id="_7-claude-trading-skills-tradermonty-claude-trading-skills" tabindex="-1">7. Claude Trading Skills（tradermonty/claude-trading-skills） <a class="header-anchor" href="#_7-claude-trading-skills-tradermonty-claude-trading-skills" aria-label="Permalink to &quot;7. Claude Trading Skills（tradermonty/claude-trading-skills）&quot;"></a></h3>
+<ul>
+<li><strong>仓库地址</strong>：<a href="https://github.com/tradermonty/claude-trading-skills" target="_blank" rel="noreferrer">https://github.com/tradermonty/claude-trading-skills</a></li>
+<li><strong>Star 数</strong>：7,786（本周 +3,113）</li>
+<li><strong>项目简介</strong>：面向 Claude Code 的市场复盘、风险管理、交易计划与日志技能；项目定位是学习和整理决策流程，不是买卖信号或自动交易工具。</li>
+<li><strong>本周热度亮点</strong>：全语言周榜本周新增 3,113 Star，显示 Agent 技能开始覆盖金融研究与复盘等垂直流程。</li>
+<li><strong>技术栈</strong>：Python</li>
+</ul>
+<h3 id="_8-ag-ui-ag-ui-protocol-ag-ui" tabindex="-1">8. AG-UI（ag-ui-protocol/ag-ui） <a class="header-anchor" href="#_8-ag-ui-ag-ui-protocol-ag-ui" aria-label="Permalink to &quot;8. AG-UI（ag-ui-protocol/ag-ui）&quot;"></a></h3>
+<ul>
+<li><strong>仓库地址</strong>：<a href="https://github.com/ag-ui-protocol/ag-ui" target="_blank" rel="noreferrer">https://github.com/ag-ui-protocol/ag-ui</a></li>
+<li><strong>Star 数</strong>：21,183（本周 +3,792）</li>
+<li><strong>项目简介</strong>：用双向事件协议连接 Agent 与用户界面，涵盖流式输出、工具调用、共享状态和人工确认；适合把已有 Agent 接入 Web 或移动应用。</li>
+<li><strong>本周热度亮点</strong>：全语言周榜本周新增 3,792 Star，Agent 与应用界面的交互协议成为独立的基础设施方向。</li>
+<li><strong>技术栈</strong>：TypeScript</li>
+</ul>
+<h3 id="_9-astryx-meta-astryx" tabindex="-1">9. Astryx（meta/astryx） <a class="header-anchor" href="#_9-astryx-meta-astryx" aria-label="Permalink to &quot;9. Astryx（meta/astryx）&quot;"></a></h3>
+<ul>
+<li><strong>仓库地址</strong>：<a href="https://github.com/meta/astryx" target="_blank" rel="noreferrer">https://github.com/meta/astryx</a></li>
+<li><strong>Star 数</strong>：32,213（本周 +3,967）</li>
+<li><strong>项目简介</strong>：面向人和编码 Agent 的开源 React 设计系统，提供可访问组件、主题和模板；适合用一致的组件快速搭建 Web 界面。目前项目处于 Beta。</li>
+<li><strong>本周热度亮点</strong>：全语言周榜本周新增 3,967 Star，“Agent-ready”设计系统把界面搭建能力延伸到可复用组件层。</li>
+<li><strong>技术栈</strong>：TypeScript</li>
+</ul>
+<h3 id="_10-univer-office-sdk-dream-num-univer" tabindex="-1">10. Univer Office SDK（dream-num/univer） <a class="header-anchor" href="#_10-univer-office-sdk-dream-num-univer" aria-label="Permalink to &quot;10. Univer Office SDK（dream-num/univer）&quot;"></a></h3>
+<ul>
+<li><strong>仓库地址</strong>：<a href="https://github.com/dream-num/univer" target="_blank" rel="noreferrer">https://github.com/dream-num/univer</a></li>
+<li><strong>Star 数</strong>：31,259（本周 +7,240）</li>
+<li><strong>项目简介</strong>：可嵌入产品的开源表格与文档组件，支持编辑、计算和协作；例如在业务应用中嵌入表格，让用户与 Agent 共同处理结构化数据。</li>
+<li><strong>本周热度亮点</strong>：全语言周榜本周新增 7,240 Star，是本期入选项目中周增量最高的项目之一，AI 办公能力正向可集成 SDK 发展。</li>
+<li><strong>技术栈</strong>：TypeScript</li>
+</ul>
+<h3 id="_11-ffmpeg-skill-kajisho5-ffmpeg-skill" tabindex="-1">11. ffmpeg-skill（kajisho5/ffmpeg-skill） <a class="header-anchor" href="#_11-ffmpeg-skill-kajisho5-ffmpeg-skill" aria-label="Permalink to &quot;11. ffmpeg-skill（kajisho5/ffmpeg-skill）&quot;"></a></h3>
+<ul>
+<li><strong>仓库地址</strong>：<a href="https://github.com/kajisho5/ffmpeg-skill" target="_blank" rel="noreferrer">https://github.com/kajisho5/ffmpeg-skill</a></li>
+<li><strong>Star 数</strong>：9,707（本周 +3,598）</li>
+<li><strong>项目简介</strong>：让编码 Agent 通过本机 FFmpeg 剪切、加字幕、重构画幅和处理响度；适合把长视频整理成短片。项目称无需云服务或 API Key，但需要本地 FFmpeg 环境。</li>
+<li><strong>本周热度亮点</strong>：全语言周榜本周新增 3,598 Star，Agent 技能继续从代码任务延伸到本地媒体制作。</li>
+<li><strong>技术栈</strong>：Python</li>
+</ul>
+<h3 id="_12-pyrit-microsoft-pyrit" tabindex="-1">12. PyRIT（microsoft/PyRIT） <a class="header-anchor" href="#_12-pyrit-microsoft-pyrit" aria-label="Permalink to &quot;12. PyRIT（microsoft/PyRIT）&quot;"></a></h3>
+<ul>
+<li><strong>仓库地址</strong>：<a href="https://github.com/microsoft/PyRIT" target="_blank" rel="noreferrer">https://github.com/microsoft/PyRIT</a></li>
+<li><strong>Star 数</strong>：5,029（本周 +182；Python 周榜补充）</li>
+<li><strong>项目简介</strong>：用于生成式 AI 安全与可靠性红队测试的工具包，提供自动扫描、适应性多轮测试、图形界面和可扩展的 Python 框架；适合评估自己负责的 AI 应用。</li>
+<li><strong>本周热度亮点</strong>：作为补充观察来自 Python 周榜，本周新增 182 Star；它补上了全语言榜单中相对少见的模型安全测试方向。</li>
+<li><strong>技术栈</strong>：Python</li>
+</ul>
+<h2 id="本周趋势总结" tabindex="-1">本周趋势总结 <a class="header-anchor" href="#本周趋势总结" aria-label="Permalink to &quot;本周趋势总结&quot;"></a></h2>
+<ol>
+<li><strong>工程流程走向闭环</strong>：方案批注、代码审查、浏览器调试与现代 Web 指南分别覆盖 Agent 开发中的决策、实现和验收环节。</li>
+<li><strong>Agent 正嵌入具体产品</strong>：AG-UI 提供交互协议，Univer 提供办公组件，Astryx 与 Stitch Skills 则连接界面设计和实现。</li>
+<li><strong>技能库转向垂直任务</strong>：近期研究、交易流程和本地视频编辑展示了 Agent 技能在代码之外的应用；其中金融项目定位于学习与流程整理，不构成投资建议。</li>
+<li><strong>安全评测成为独立方向</strong>：PyRIT 将生成式 AI 的红队测试做成工具链，补充了开发效率之外的风险检查视角。</li>
+</ol>
+<blockquote>
+<p>注：Star 总数是 2026-11-23 的 GitHub API 快照，周增量取本期实际访问的 Trending 周榜页面；全语言榜与 Python 补充榜分别标注。
+<em>（内容由 AI 生成，仅供参考）</em></p>
+</blockquote>
+]]></content:encoded>
+            <author>花木凋零成兰</author>
+        </item>
         <item>
             <title><![CDATA[GitHub 热门 AI 项目（2026 年第 47 周）]]></title>
             <link>https://imulan.top/GitHub相关/2026/GitHub热门AI项目（2026年第47周）.html</link>
@@ -2239,6 +2363,7 @@
 <p>这里按周整理 GitHub Trending 中值得关注的 AI 项目，记录项目简介、周度 Star 增长与趋势观察。数据为发布时的榜单快照，仅供了解开源 AI 项目的阶段性热度。</p>
 <h2 id="_2026-年" tabindex="-1">2026 年 <a class="header-anchor" href="#_2026-年" aria-label="Permalink to &quot;2026 年&quot;"></a></h2>
 <ul>
+<li><a href="./2026/GitHub热门AI项目（2026年第48周）.html">GitHub 热门 AI 项目（第 48 周）</a></li>
 <li><a href="./2026/GitHub热门AI项目（2026年第47周）.html">GitHub 热门 AI 项目（第 47 周）</a></li>
 <li><a href="./2026/GitHub热门AI项目（2026年第46周）.html">GitHub 热门 AI 项目（第 46 周）</a></li>
 <li><a href="./2026/GitHub热门AI项目（2026年第45周）.html">GitHub 热门 AI 项目（第 45 周）</a></li>
